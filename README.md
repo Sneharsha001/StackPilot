@@ -1,4 +1,3 @@
 # StackPilot
 Saas Project
-----------
 
